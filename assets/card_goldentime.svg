@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="280" viewBox="0 0 490 280" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+<title>GoldenTime</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff694b"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<radialGradient id="rg" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff694b" stop-opacity=".16"/><stop offset=".6" stop-color="#ff694b" stop-opacity="0"/></radialGradient></defs>
+<style>
+.k{font-size:11px;fill:#ff694b;letter-spacing:1.5px;font-weight:700}.t{font-size:24px;fill:#f1f5f9;font-weight:800}
+.ds{font-size:13px;fill:#94a3b8}.mv{font-size:19px;font-weight:800}.ml{font-size:10.5px;fill:#64748b}.tc{font-size:11px;fill:#cbd5e1}
+.in{opacity:0;animation:fi .5s ease-out forwards}@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:400;stroke-dashoffset:400;animation:dr 2.2s ease-out .3s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.pop{opacity:0;animation:fi .4s ease-out forwards}
+.grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:gr 1s cubic-bezier(.2,1.2,.4,1) forwards}@keyframes gr{to{transform:scaleY(1)}}
+.ring{stroke-dashoffset:var(--c);animation:rg 1.8s ease-out .3s forwards}@keyframes rg{to{stroke-dashoffset:0}}
+.bd{animation:pl 4s ease-in-out infinite}@keyframes pl{0%,100%{stroke-opacity:.9}50%{stroke-opacity:.35}}
+</style>
+<rect x="1" y="1" width="488" height="278" rx="16" fill="#0a0f1e"/>
+<rect x="1" y="1" width="488" height="278" rx="16" fill="url(#rg)"/>
+<rect x="1" y="1" width="488" height="278" rx="16" fill="none" stroke="url(#g)" stroke-width="1.5" class="bd"/>
+<text x="24" y="36" class="k">DATA ENGINEERING · CÍVICA</text>
+<text x="24" y="76" class="t">GoldenTime</text>
+<text x="24" y="108" class="ds">Del dato sucio a la decisión:</text><text x="24" y="127" class="ds">pipeline Medallion para un grupo de</text><text x="24" y="146" class="ds">relojes de lujo de segunda mano.</text>
+<g transform="translate(316,58) scale(1)"><line x1="72" y1="46" x2="28" y2="21" stroke="#ff694b" stroke-opacity=".6" class="draw" style="animation-delay:0.3s"/><line x1="72" y1="46" x2="136" y2="21" stroke="#ff694b" stroke-opacity=".6" class="draw" style="animation-delay:0.44999999999999996s"/><line x1="72" y1="46" x2="28" y2="87" stroke="#ff694b" stroke-opacity=".6" class="draw" style="animation-delay:0.6s"/><line x1="72" y1="46" x2="136" y2="87" stroke="#ff694b" stroke-opacity=".6" class="draw" style="animation-delay:0.75s"/><rect x="18" y="14" width="20" height="14" rx="3" fill="#0f172a" stroke="#94a3b8" class="pop" style="animation-delay:0.9s"/><rect x="126" y="14" width="20" height="14" rx="3" fill="#0f172a" stroke="#94a3b8" class="pop" style="animation-delay:1.02s"/><rect x="18" y="80" width="20" height="14" rx="3" fill="#0f172a" stroke="#94a3b8" class="pop" style="animation-delay:1.1400000000000001s"/><rect x="126" y="80" width="20" height="14" rx="3" fill="#0f172a" stroke="#94a3b8" class="pop" style="animation-delay:1.26s"/><rect x="56" y="35" width="32" height="22" rx="4" fill="#ff694b" fill-opacity=".25" stroke="#ff694b" class="pop" style="animation-delay:.2s"/><text x="72" y="50" text-anchor="middle" font-size="9" fill="#ff694b">fct</text></g>
+<line x1="24" y1="160" x2="466" y2="160" stroke="#1e293b"/>
+<g class="in" style="animation-delay:0.35s"><text x="24" y="188" class="mv" fill="#ff694b">1,2 M</text><text x="24" y="206" class="ml">filas procesadas</text></g><g class="in" style="animation-delay:0.47s"><text x="136" y="188" class="mv" fill="#ff694b">29</text><text x="136" y="206" class="ml">modelos dbt</text></g><g class="in" style="animation-delay:0.59s"><text x="248" y="188" class="mv" fill="#ff694b">180</text><text x="248" y="206" class="ml">tests de calidad</text></g>
+<g class="in" style="animation-delay:0.60s"><rect x="24" y="228" width="77" height="22" rx="11" fill="#ff694b" fill-opacity=".10" stroke="#ff694b" stroke-opacity=".4"/><text x="63" y="243" text-anchor="middle" class="tc">Snowflake</text></g><g class="in" style="animation-delay:0.66s"><rect x="109.4" y="228" width="38" height="22" rx="11" fill="#ff694b" fill-opacity=".10" stroke="#ff694b" stroke-opacity=".4"/><text x="128" y="243" text-anchor="middle" class="tc">dbt</text></g><g class="in" style="animation-delay:0.72s"><rect x="155.2" y="228" width="38" height="22" rx="11" fill="#ff694b" fill-opacity=".10" stroke="#ff694b" stroke-opacity=".4"/><text x="174" y="243" text-anchor="middle" class="tc">SQL</text></g><g class="in" style="animation-delay:0.78s"><rect x="201.0" y="228" width="71" height="22" rx="11" fill="#ff694b" fill-opacity=".10" stroke="#ff694b" stroke-opacity=".4"/><text x="236" y="243" text-anchor="middle" class="tc">Power BI</text></g>
+<text x="466" y="264" text-anchor="end" font-size="11" fill="#64748b">ver repo →</text>
+</svg>

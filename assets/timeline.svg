@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+<title>Trayectoria de Franco Panero</title>
+<defs><linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="130" y1="0" x2="870" y2="0"><stop offset="0" stop-color="#64748b"/><stop offset=".5" stop-color="#ff694b"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+<style>.dt{font-size:11.5px;font-weight:700}.a{font-size:12px;fill:#e2e8f0}.c{font-size:11px;fill:#64748b}.hd{font-size:13px;fill:#94a3b8;letter-spacing:2px}
+.ln{stroke-dasharray:740;stroke-dashoffset:740;animation:dr 2.4s ease-out .2s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.ev{opacity:0;animation:fi .6s ease-out forwards}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dot{animation:mv 6s ease-in-out 2.6s infinite}@keyframes mv{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(740px);opacity:0}}</style>
+<rect x="1" y="1" width="998" height="298" rx="16" fill="#0a0f1e" stroke="url(#bd)" stroke-opacity=".7"/>
+<text x="40" y="40" class="hd">TRAYECTORIA</text><text x="960" y="40" text-anchor="end" class="hd" style="letter-spacing:0">$ git log --career --oneline</text>
+<line x1="40" y1="54" x2="960" y2="54" stroke="#1e293b"/>
+<g transform="translate(0,52)">
+<line x1="130" y1="120" x2="870" y2="120" stroke="url(#ln)" stroke-width="2.5" class="ln"/>
+<circle class="dot" cx="130" cy="120" r="3.5" fill="#fff"/>
+<g class="ev" style="animation-delay:0.40s">
+<circle cx="130" cy="120" r="11" fill="#94a3b8" opacity=".18"/><circle cx="130" cy="120" r="6" fill="#94a3b8"/>
+<line x1="130" y1="108" x2="130" y2="92" stroke="#94a3b8" stroke-opacity=".5"/>
+<text x="130" y="28" text-anchor="middle" class="dt" fill="#94a3b8">2022 – 2026</text>
+<text x="130" y="46" text-anchor="middle" class="a">Grado en Gestión de la</text>
+<text x="130" y="62" text-anchor="middle" class="a">Información y Contenidos</text>
+<text x="130" y="78" text-anchor="middle" class="c">Universidad de Murcia</text></g>
+<g class="ev" style="animation-delay:0.75s">
+<circle cx="278" cy="120" r="11" fill="#38bdf8" opacity=".18"/><circle cx="278" cy="120" r="6" fill="#38bdf8"/>
+<line x1="278" y1="132" x2="278" y2="148" stroke="#38bdf8" stroke-opacity=".5"/>
+<text x="278" y="166" text-anchor="middle" class="dt" fill="#38bdf8">Ene – May 2026</text>
+<text x="278" y="184" text-anchor="middle" class="a">Analista de Datos</text>
+<text x="278" y="200" text-anchor="middle" class="a">de Marketing (prácticas)</text>
+<text x="278" y="216" text-anchor="middle" class="c">Vrio · Murcia</text></g>
+<g class="ev" style="animation-delay:1.10s">
+<circle cx="426" cy="120" r="11" fill="#a78bfa" opacity=".18"/><circle cx="426" cy="120" r="6" fill="#a78bfa"/>
+<line x1="426" y1="108" x2="426" y2="92" stroke="#a78bfa" stroke-opacity=".5"/>
+<text x="426" y="28" text-anchor="middle" class="dt" fill="#a78bfa">2026</text>
+<text x="426" y="46" text-anchor="middle" class="a">TFG · SentAI-Scan</text>
+<text x="426" y="62" text-anchor="middle" class="a">NLP y sentimiento</text>
+<text x="426" y="78" text-anchor="middle" class="c">RoBERTa + VADER</text></g>
+<g class="ev" style="animation-delay:1.45s">
+<circle cx="574" cy="120" r="11" fill="#ff694b" opacity=".18"/><circle cx="574" cy="120" r="6" fill="#ff694b"/>
+<line x1="574" y1="132" x2="574" y2="148" stroke="#ff694b" stroke-opacity=".5"/>
+<text x="574" y="166" text-anchor="middle" class="dt" fill="#ff694b">Sept 2026 – hoy</text>
+<text x="574" y="184" text-anchor="middle" class="a">Data Engineer Trainee</text>
+<text x="574" y="200" text-anchor="middle" class="a">dbt · Snowflake · SQL</text>
+<text x="574" y="216" text-anchor="middle" class="c">Cívica · Granada</text></g>
+<g class="ev" style="animation-delay:1.80s">
+<circle cx="722" cy="120" r="11" fill="#fbbf24" opacity=".18"/><circle cx="722" cy="120" r="6" fill="#fbbf24"/>
+<line x1="722" y1="108" x2="722" y2="92" stroke="#fbbf24" stroke-opacity=".5"/>
+<text x="722" y="28" text-anchor="middle" class="dt" fill="#fbbf24">2026</text>
+<text x="722" y="46" text-anchor="middle" class="a">3.er puesto</text>
+<text x="722" y="62" text-anchor="middle" class="a">NASA Space Apps</text>
+<text x="722" y="78" text-anchor="middle" class="c">Granada · Neoda</text></g>
+<g class="ev" style="animation-delay:2.15s">
+<circle cx="870" cy="120" r="11" fill="#2dd4bf" opacity=".18"/><circle cx="870" cy="120" r="6" fill="#2dd4bf"/>
+<line x1="870" y1="132" x2="870" y2="148" stroke="#2dd4bf" stroke-opacity=".5"/>
+<text x="870" y="166" text-anchor="middle" class="dt" fill="#2dd4bf">2026 – 2027</text>
+<text x="870" y="184" text-anchor="middle" class="a">Máster Big Data, Data</text>
+<text x="870" y="200" text-anchor="middle" class="a">Science y Business Analytics</text>
+<text x="870" y="216" text-anchor="middle" class="c">UCM · en curso</text></g>
+</g></svg>
