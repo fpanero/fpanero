@@ -36,7 +36,7 @@
 <g class="ev" style="animation-delay:1.45s">
 <circle cx="574" cy="120" r="11" fill="#ff694b" opacity=".18"/><circle cx="574" cy="120" r="6" fill="#ff694b"/>
 <line x1="574" y1="132" x2="574" y2="148" stroke="#ff694b" stroke-opacity=".5"/>
-<text x="574" y="166" text-anchor="middle" class="dt" fill="#ff694b">Sept 2026 – hoy</text>
+<text x="574" y="166" text-anchor="middle" class="dt" fill="#ff694b">Sept – Nov 2026</text>
 <text x="574" y="184" text-anchor="middle" class="a">Data Engineer Trainee</text>
 <text x="574" y="200" text-anchor="middle" class="a">dbt · Snowflake · SQL</text>
 <text x="574" y="216" text-anchor="middle" class="c">Cívica · Granada</text></g>

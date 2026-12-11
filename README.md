@@ -1,5 +1,5 @@
 <a href="https://fpanero.github.io">
-  <img src="assets/hero.svg" alt="Franco Panero · Data Engineer Trainee en Cívica · SQL, Python, dbt, Snowflake y Power BI" width="100%">
+  <img src="assets/hero.svg" alt="Franco Panero · Data Engineer y Data Scientist · SQL, Python, dbt, Snowflake y Power BI" width="100%">
 </a>
 
 <p align="center">
@@ -11,11 +11,11 @@
 
 ## Sobre mí
 
-Soy **Franco**, perfil junior de datos entre la **ingeniería** y la **ciencia de datos**. Ahora mismo trabajo como **Data Engineer Trainee en Cívica**, donde construyo pipelines ELT y modelos dimensionales con **SQL, dbt y Snowflake**, y estudio el **Máster en Big Data, Data Science y Business Analytics** en la Universidad Complutense de Madrid.
+Soy **Franco**, perfil junior de datos entre la **ingeniería** y la **ciencia de datos**. De septiembre a noviembre de 2026 fui **Data Engineer Trainee en Cívica**, donde construí pipelines ELT y modelos dimensionales con **SQL, dbt y Snowflake**. Ahora estudio el **Máster en Big Data, Data Science y Business Analytics** en la Universidad Complutense de Madrid.
 
 Me gusta llevar un dato de principio a fin: ingerirlo, limpiarlo, modelarlo, testearlo y convertirlo en una respuesta de negocio que alguien pueda usar.
 
-- 🛠️ **Ahora:** pipelines con dbt sobre Snowflake, modelado dimensional y calidad del dato.
+- 🛠️ **Último puesto:** Data Engineer Trainee en Cívica (sept – nov 2026): pipelines con dbt sobre Snowflake, modelado dimensional y calidad del dato.
 - 🏆 **3.er puesto** en el NASA Space Apps Challenge 2026 (Granada) con [Neoda](https://github.com/fpanero/neoda).
 - 🎓 Graduado en Gestión de la Información y Contenidos Digitales (Universidad de Murcia).
 - 🔎 **Busco** una posición junior o de prácticas en Data Engineering, Data Science o Data Analytics.
