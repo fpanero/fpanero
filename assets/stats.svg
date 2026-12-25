@@ -8,7 +8,7 @@
 .gw{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:gw .9s ease-out forwards}@keyframes gw{to{transform:scaleX(1)}}
 </style>
 <rect x="1" y="1" width="998" height="248" rx="16" fill="#0a0f1e" stroke="url(#bd)" stroke-opacity=".7"/>
-<text x="32" y="40" class="hd">GITHUB.STATS</text><text x="968" y="40" text-anchor="end" class="hd" style="letter-spacing:0">actualizado 24/12/2026</text>
+<text x="32" y="40" class="hd">GITHUB.STATS</text><text x="968" y="40" text-anchor="end" class="hd" style="letter-spacing:0">actualizado 25/12/2026</text>
 <line x1="32" y1="54" x2="968" y2="54" stroke="#1e293b"/>
 <g class="in" style="animation-delay:0.20s" transform="translate(32,74)"><rect width="138" height="140" rx="12" fill="#0f172a" stroke="#a78bfa" stroke-opacity=".35"/><text x="16" y="54" class="big" fill="#a78bfa">177</text><text x="16" y="84" class="lb">contribuciones</text><text x="16" y="104" class="sm">en total</text></g>
 <g class="in" style="animation-delay:0.32s" transform="translate(182,74)"><rect width="138" height="140" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/><text x="16" y="54" class="big" fill="#22d3ee">149</text><text x="16" y="84" class="lb">commits</text><text x="16" y="104" class="sm">en 2026</text></g>
